@@ -1,0 +1,62 @@
+# [4346. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/)
+
+**Date:** 2026-12-11  
+**Difficulty:** Medium  
+**Tags:** `Two Pointers, String`
+
+---
+
+## Problem Description
+
+You are given two strings s and t consisting of lowercase English letters.
+
+You may choose at most one index in s and replace the character at that index with any lowercase English letter.
+
+Return true if it is possible to make s a subsequence of t; otherwise, return false.
+
+&nbsp;
+Example 1:
+
+
+Input: s = &quot;cat&quot;, t = &quot;chat&quot;
+
+Output: true
+
+Explanation:
+
+
+	Replace s[1] from &#39;a&#39; to &#39;h&#39;. The resulting string is &quot;cht&quot;.
+	&quot;cht&quot; is a subsequence of &quot;chat&quot; because we can match &#39;c&#39;, &#39;h&#39;, and &#39;t&#39; in order.
+
+
+
+Example 2:
+
+
+Input: s = &quot;plane&quot;, t = &quot;apple&quot;
+
+Output: false
+
+Explanation:
+
+
+	The characters &#39;p&#39;, &#39;l&#39;, and &#39;e&#39; can be matched in t, but the remaining characters cannot be matched while preserving the required order.
+	Even after replacing any one character in s, it is impossible to make s a subsequence of t.
+
+
+
+&nbsp;
+Constraints:
+
+
+	1 &lt;= s.length, t.length &lt;= 105
+	s and t consist only of lowercase English letters.
+
+
+
+---
+
+## My Notes & Solution
+```cpp
+// Write your C++ solution here
+```
